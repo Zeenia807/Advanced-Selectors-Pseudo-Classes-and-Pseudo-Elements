@@ -1,0 +1,23 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0D1117;
+    color: #C9D1D9;
+
+}
+
+<h1 {
+    color: #58A6FF;
+}
+
+/*Attribute Selector */
+a{
+    color: #8B949E;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #1F6FEB;
+} 
+
+/* Child Selector */
+ul
